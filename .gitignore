@@ -1,0 +1,25 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller / Build outputs
+build/
+dist/
+dist_bin/
+dist_release/
+release_build/
+
+# Logs & temp test outputs
+logs/*.log
+tests/test_output/
+*.log
+
+# Generated Excel outputs
+*.xlsx
+*.xls
+
+# Pytest cache & IDEs
+.pytest_cache/
+.vscode/
+.idea/
